@@ -1,81 +1,31 @@
-# TERRA & LIVING – Apartment Rental Landing Page
 
-## Project Overview
+# OIBSIP – Oasis Infobyte Internship
 
-TERRA & LIVING is a modern and responsive apartment rental landing page developed as part of the Oasis Infobyte Web Development and Designing Internship – Level 1, Task 1.
+This repository contains the projects and tasks completed during my internship at Oasis Infobyte under the **Web Development and Designing** track.
 
-The website presents apartment rental options through a clean, elegant design with a warm brown and burnt-orange colour palette.
+## 👩‍💻 Intern Information
 
-**Tagline:** Find a space. Feel at home.
+- **Name:** Jayani Madhuka
+- **Internship:** Oasis Infobyte
+- **Track:** Web Development and Designing
 
-## Technologies Used
+## 📂 Tasks
 
-- HTML5
-- CSS3
-- Google Fonts
-- Flexbox
-- CSS Grid
-- Media Queries
+### Level 1
 
-## Features
+| Task | Project | Technologies |
+|---|---|---|
+| Task 1 | Landing Page | HTML, CSS |
+| Task 2 | Personal Portfolio | HTML, CSS, JavaScript |
+| Task 3 | Temperature Converter | HTML, CSS, JavaScript |
 
-- Responsive navigation bar
-- Attractive hero section with a call-to-action button
-- Introduction section
-- Featured apartment cards
-- Why Choose Us section
-- Amenities section
-- About section
-- Contact section
-- Footer with contact and social links
-- Responsive layout for mobile and desktop screens
-- Custom SVG brand logo
+## 🛠️ Technologies
 
-## Project Structure
+HTML5 • CSS3 • JavaScript • Git • GitHub
 
-```text
-WebDev-L1-LandingPage/
-│
-├── index.html
-├── style.css
-├── README.md
-│
-└── screenshots/
-    ├── desktop-home.png
-    ├── apartments.png
-    └── mobile-view.png
-```
+---
 
-## How to Run the Project
+Each project folder contains the source code, README documentation, and relevant screenshots.
 
-1. Clone or download this repository.
-2. Open the `WebDev-L1-LandingPage` folder in Visual Studio Code.
-3. Open `index.html` using a browser or Live Server extension.
+Thank you for visiting my internship repository!
 
-## Screenshots
-
-### Desktop View
-
-![Desktop Home](screenshots/desktop-home.png)
-
-### Apartments Section
-
-![Apartments](screenshots/apartments1.png)
-             (screenshots/apartments2.png)
-             (screenshots/apartments3.png)
-             (screenshots/apartments4.png)
-
-### Mobile View
-
-![Mobile View](screenshots/mobile-view.png)
-
-## Disclaimer
-
-This project is a frontend demonstration. Apartment details, rental prices and contact information are sample content and do not represent actual rental listings.
-
-## Internship Information
-
-- **Organization:** Oasis Infobyte
-- **Internship Track:** Web Development and Designing
-- **Level:** Level 1
-- **Task:** Task 01 – Landing Page
