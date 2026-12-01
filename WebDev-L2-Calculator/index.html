@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090a12">
+
+    <title>NEONIX | Smart Calculator</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="ambient ambient-purple"></div>
+    <div class="ambient ambient-cyan"></div>
+
+    <main class="app">
+
+        <!-- HEADER -->
+        <header class="topbar">
+
+            <a href="#" class="brand">
+             <img src="mylogo.jpg" alt="Logo" class="brand-logo">
+             <span>NEON<span class="brand-accent">IX</span></span>
+            </a>
+
+            <div class="header-actions">
+                <span class="theme-label" id="themeLabel">DARK MODE</span>
+
+                <button class="theme-button" id="themeToggle"
+                        aria-label="Switch theme">
+                    <span id="themeIcon">☀</span>
+                </button>
+            </div>
+
+        </header>
+
+        <!-- HERO -->
+        <section class="hero">
+
+            <div class="hero-content">
+                <div class="hero-tag">
+                    <span class="tag-dot"></span>
+                    SMART CALCULATION SPACE
+                </div>
+
+                <h1>
+                    Numbers meet<br>
+                    <span>intelligence.</span>
+                </h1>
+
+                <p>
+                    A smarter way to calculate.
+                    Simple tools, powerful precision.
+                </p>
+            </div>
+
+            <div class="hero-decoration">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="orbit-center">N</div>
+                <span class="decoration-plus">+</span>
+                <span class="decoration-times">×</span>
+            </div>
+
+        </section>
+
+        <!-- MAIN CONTENT -->
+        <section class="main-grid">
+
+            <!-- CALCULATOR -->
+            <div class="glass-card calculator-card">
+
+                <div class="card-heading">
+                    <div>
+                        <span class="eyebrow">01 / CALCULATOR</span>
+                        <h2>Calculate</h2>
+                    </div>
+
+                    <div class="live-status">
+                        <span class="live-dot"></span>
+                        LIVE
+                    </div>
+                </div>
+
+                <!-- DISPLAY -->
+                <div class="display-box">
+
+                    <div class="display-heading">
+                        <span>YOUR EXPRESSION</span>
+                        <span id="displayStatus">READY</span>
+                    </div>
+
+                    <div class="expression-display" id="expression">
+                        0
+                    </div>
+
+                    <div class="display-divider"></div>
+
+                    <div class="answer-row">
+                        <span>RESULT</span>
+                        <strong id="result">0</strong>
+                    </div>
+
+                </div>
+
+                <!-- KEYPAD -->
+                <div class="keypad">
+
+                    <button class="key key-special"
+                            data-action="clear">AC</button>
+
+                    <button class="key key-special"
+                            data-action="delete">DEL</button>
+
+                    <button class="key key-special"
+                            data-action="bracket">( )</button>
+
+                    <button class="key key-operator"
+                            data-value="÷">÷</button>
+
+                    <button class="key" data-value="7">7</button>
+                    <button class="key" data-value="8">8</button>
+                    <button class="key" data-value="9">9</button>
+
+                    <button class="key key-operator"
+                            data-value="×">×</button>
+
+                    <button class="key" data-value="4">4</button>
+                    <button class="key" data-value="5">5</button>
+                    <button class="key" data-value="6">6</button>
+
+                    <button class="key key-operator"
+                            data-value="−">−</button>
+
+                    <button class="key" data-value="1">1</button>
+                    <button class="key" data-value="2">2</button>
+                    <button class="key" data-value="3">3</button>
+
+                    <button class="key key-operator"
+                            data-value="+">+</button>
+
+                    <button class="key key-special"
+                            data-value="%">%</button>
+
+                    <button class="key" data-value="0">0</button>
+                    <button class="key" data-value=".">.</button>
+
+                    <button class="key key-equals"
+                            data-action="calculate">=</button>
+
+                </div>
+
+                <div class="calculator-hint">
+                    <span>⌨ Keyboard supported</span>
+                    <span>ESC = CLEAR</span>
+                </div>
+
+            </div>
+
+            <!-- HISTORY -->
+            <aside class="glass-card history-card">
+
+                <div class="card-heading">
+                    <div>
+                        <span class="eyebrow">02 / YOUR ACTIVITY</span>
+                        <h2>History</h2>
+                    </div>
+
+                    <button class="clear-history" id="clearHistory">
+                        Clear all
+                    </button>
+                </div>
+
+                <div class="history-summary">
+                    <div>
+                        <span class="summary-label">TOTAL CALCULATIONS</span>
+                        <strong id="historyCount">00</strong>
+                    </div>
+
+                    <div class="summary-icon">↗</div>
+                </div>
+
+                <div class="history-list" id="historyList">
+
+                    <div class="empty-history">
+                        <div class="empty-symbol">◷</div>
+                        <h3>Nothing here yet</h3>
+                        <p>
+                            Your calculations will appear here
+                            once you start.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="history-footer">
+                    <span class="history-live-dot"></span>
+                    RECENT CALCULATIONS
+                </div>
+
+            </aside>
+
+        </section>
+
+        <!-- BOTTOM FEATURES -->
+        <section class="features">
+
+            <div class="feature-card">
+                <div class="feature-icon purple-icon">✦</div>
+
+                <div>
+                    <h3>Smart Precision</h3>
+                    <p>Accurate mathematical operations.</p>
+                </div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon cyan-icon">⌨</div>
+
+                <div>
+                    <h3>Quick Access</h3>
+                    <p>Calculate using your keyboard.</p>
+                </div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon pink-icon">◐</div>
+
+                <div>
+                    <h3>Personal Theme</h3>
+                    <p>Choose your preferred appearance.</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <span>© 2026 NEONIX CALCULATOR</span>
+            <span>BUILT FOR PRECISION <span class="footer-star">✦</span></span>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
