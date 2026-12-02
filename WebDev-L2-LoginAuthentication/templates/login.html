@@ -1,0 +1,115 @@
+
+{% extends "base.html" %}
+
+{% block title %}Login | NEXORA{% endblock %}
+
+{% block content %}
+<section class="auth-layout">
+
+    <div class="auth-intro">
+        <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            YOUR DIGITAL SPACE
+        </div>
+
+        <h1>Welcome back<br>to your <span>space.</span></h1>
+
+        <p class="intro-description">
+            Sign in to continue your journey.
+            Your workspace is waiting for you.
+        </p>
+
+        <div class="feature-list">
+            <div class="feature-item">
+                <span class="feature-icon">✦</span>
+                <span>Simple and secure access</span>
+            </div>
+
+            <div class="feature-item">
+                <span class="feature-icon">◈</span>
+                <span>Your personal dashboard</span>
+            </div>
+
+            <div class="feature-item">
+                <span class="feature-icon">⌁</span>
+                <span>Designed around you</span>
+            </div>
+        </div>
+
+        <div class="intro-decoration">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="orbit-core">N</div>
+        </div>
+    </div>
+
+    <div class="auth-card">
+        <div class="card-heading">
+            <span class="card-label">WELCOME BACK</span>
+            <h2>Sign in</h2>
+            <p>Enter your credentials to access your account.</p>
+        </div>
+
+        <form action="{{ url_for('login') }}" method="POST" class="auth-form" data-form="login">
+
+            <div class="form-group">
+                <label for="identifier">Username or Email</label>
+
+                <div class="input-wrap">
+                    <span class="input-icon">✉</span>
+                    <input
+                        type="text"
+                        id="identifier"
+                        name="identifier"
+                        placeholder="Enter your username or email"
+                        autocomplete="username"
+                        required
+                    >
+                </div>
+            </div>
+
+            <div class="form-group">
+                <div class="label-row">
+                    <label for="login-password">Password</label>
+                </div>
+
+                <div class="input-wrap">
+                    <span class="input-icon">⌑</span>
+                    <input
+                        type="password"
+                        id="login-password"
+                        name="password"
+                        placeholder="Enter your password"
+                        autocomplete="current-password"
+                        required
+                    >
+
+                    <button type="button" class="password-toggle" data-toggle="login-password" aria-label="Show password">
+                        Show
+                    </button>
+                </div>
+            </div>
+
+            <button type="submit" class="primary-btn">
+                <span>Login to account</span>
+                <span class="btn-arrow">→</span>
+            </button>
+
+        </form>
+
+        <div class="form-divider">
+            <span>NEW TO NEXORA?</span>
+        </div>
+
+        <a href="{{ url_for('register') }}" class="secondary-btn">
+            Create an account
+            <span>↗</span>
+        </a>
+
+        <p class="card-note">
+            <span>◆</span> Your account is protected with secure authentication.
+        </p>
+    </div>
+
+</section>
+{% endblock %}

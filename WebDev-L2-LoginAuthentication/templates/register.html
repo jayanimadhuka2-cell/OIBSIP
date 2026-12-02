@@ -1,0 +1,160 @@
+
+{% extends "base.html" %}
+
+{% block title %}Create Account | NEXORA{% endblock %}
+
+{% block content %}
+<section class="auth-layout register-layout">
+
+    <div class="auth-intro">
+        <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            START SOMETHING NEW
+        </div>
+
+        <h1>Your next<br>chapter starts <span>here.</span></h1>
+
+        <p class="intro-description">
+            Create your account and discover a simpler,
+            smarter digital experience.
+        </p>
+
+        <div class="feature-list">
+            <div class="feature-item">
+                <span class="feature-icon">✦</span>
+                <span>Quick and easy registration</span>
+            </div>
+
+            <div class="feature-item">
+                <span class="feature-icon">◈</span>
+                <span>Protected personal account</span>
+            </div>
+
+            <div class="feature-item">
+                <span class="feature-icon">⌁</span>
+                <span>Your own private workspace</span>
+            </div>
+        </div>
+
+        <div class="intro-decoration">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="orbit-core">N</div>
+        </div>
+    </div>
+
+    <div class="auth-card register-card">
+        <div class="card-heading">
+            <span class="card-label">CREATE YOUR ACCOUNT</span>
+            <h2>Get started</h2>
+            <p>Fill in your details to join NEXORA.</p>
+        </div>
+
+        <form action="{{ url_for('register') }}" method="POST" class="auth-form" data-form="register">
+
+            <div class="form-group">
+                <label for="username">Username</label>
+
+                <div class="input-wrap">
+                    <span class="input-icon">◉</span>
+                    <input
+                        type="text"
+                        id="username"
+                        name="username"
+                        placeholder="Choose a username"
+                        autocomplete="username"
+                        minlength="3"
+                        required
+                    >
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+
+                <div class="input-wrap">
+                    <span class="input-icon">✉</span>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="you@example.com"
+                        autocomplete="email"
+                        required
+                    >
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="register-password">Password</label>
+
+                <div class="input-wrap">
+                    <span class="input-icon">⌑</span>
+                    <input
+                        type="password"
+                        id="register-password"
+                        name="password"
+                        placeholder="Create a strong password"
+                        autocomplete="new-password"
+                        required
+                    >
+
+                    <button type="button" class="password-toggle" data-toggle="register-password" aria-label="Show password">
+                        Show
+                    </button>
+                </div>
+
+                <div class="password-rules">
+                    <span class="rule" data-rule="length">● At least 8 characters</span>
+                    <span class="rule" data-rule="number">● At least 1 number</span>
+                </div>
+
+                <div class="strength-track">
+                    <div class="strength-fill" id="strength-fill"></div>
+                </div>
+                <span class="strength-label" id="strength-label">Password strength</span>
+            </div>
+
+            <div class="form-group">
+                <label for="confirm-password">Confirm Password</label>
+
+                <div class="input-wrap">
+                    <span class="input-icon">⌑</span>
+                    <input
+                        type="password"
+                        id="confirm-password"
+                        name="confirm_password"
+                        placeholder="Enter your password again"
+                        autocomplete="new-password"
+                        required
+                    >
+
+                    <button type="button" class="password-toggle" data-toggle="confirm-password" aria-label="Show password">
+                        Show
+                    </button>
+                </div>
+            </div>
+
+            <button type="submit" class="primary-btn">
+                <span>Create my account</span>
+                <span class="btn-arrow">→</span>
+            </button>
+
+        </form>
+
+        <div class="form-divider">
+            <span>ALREADY HAVE AN ACCOUNT?</span>
+        </div>
+
+        <a href="{{ url_for('login') }}" class="secondary-btn">
+            Sign in instead
+            <span>↗</span>
+        </a>
+
+        <p class="card-note">
+            <span>◆</span> Your password will be securely hashed before storage.
+        </p>
+    </div>
+
+</section>
+{% endblock %}

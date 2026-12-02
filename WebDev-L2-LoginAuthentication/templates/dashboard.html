@@ -1,0 +1,67 @@
+
+{% extends "base.html" %}
+
+{% block title %}Dashboard | NEXORA{% endblock %}
+
+{% block content %}
+<section class="dashboard-page">
+
+    <div class="dashboard-welcome">
+        <div>
+            <span class="card-label">YOUR PERSONAL SPACE</span>
+            <h1>Welcome back, <span>{{ session.get('username', 'User') }}</span> ✨</h1>
+            <p>Everything is in place. Make today count.</p>
+        </div>
+
+        <div class="welcome-symbol">N</div>
+    </div>
+
+    <div class="dashboard-grid">
+
+        <div class="dashboard-card profile-card">
+            <div class="profile-avatar">
+                {{ session.get('username', 'U')[:1]|upper }}
+            </div>
+
+            <span class="card-label">ACCOUNT PROFILE</span>
+            <h2>{{ session.get('username', 'User') }}</h2>
+            <p class="profile-email">{{ session.get('email', '') }}</p>
+
+            <div class="account-status">
+                <span class="status-dot"></span>
+                Account active
+            </div>
+        </div>
+
+        <div class="dashboard-card security-card">
+            <span class="security-icon">◈</span>
+            <span class="card-label">SECURITY STATUS</span>
+            <h2>You're protected.</h2>
+            <p>Your account is currently authenticated through a secure session.</p>
+
+            <div class="security-tag">
+                <span class="status-dot"></span>
+                SESSION ACTIVE
+            </div>
+        </div>
+
+    </div>
+
+    <div class="dashboard-card activity-card">
+        <div class="activity-icon">✦</div>
+        <div>
+            <span class="card-label">YOU'RE ALL SET</span>
+            <h2>Welcome to your NEXORA workspace.</h2>
+            <p>Your login was successful. You can safely log out whenever you're finished.</p>
+        </div>
+    </div>
+
+    <form action="{{ url_for('logout') }}" method="POST" class="logout-form">
+        <button type="submit" class="logout-btn">
+            <span>↗</span>
+            Logout
+        </button>
+    </form>
+
+</section>
+{% endblock %}
