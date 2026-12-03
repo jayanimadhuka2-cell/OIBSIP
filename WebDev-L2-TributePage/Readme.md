@@ -61,4 +61,4 @@ The website uses a modern technology-inspired color palette:
 
 ## 🎯 Internship Information
 
-- **Organization:** Oasis Infoby
+- **Organization:** Oasis Infobyte
