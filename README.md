@@ -23,7 +23,7 @@ This repository contains the projects and tasks completed during my internship a
 | Task | Project | Technologies |
 |---|---|---|
 | Task 1 | Calculator | HTML, CSS, JavaScript |
-| Task 2 | Tribute Page | HTML, CSS |
+| Task 2 | Tribute Page | HTML, CSS, Javascript |
 | Task 3 | To-Do Web App | HTML, CSS, JavaScript |
 | Task 4 | Login Authentication System | HTML, CSS, JavaScript, Python Flask,MongoDB |
 
